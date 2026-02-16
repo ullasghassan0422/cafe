@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tindi Mane | Authentic South Indian Tastes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <a href="#" class="logo">TINDI <span>MANE</span></a>
+            <span class="tagline">Taste of Hassan</span>
+        </div>
+
+        <nav>
+            <a href="#" class="nav-link">Home</a>
+            <div class="dropdown">
+                <a href="#menu" class="nav-link">Menu ▾</a>
+                <div class="dropdown-content">
+                    <a href="#breakfast">Breakfast</a>
+                    <a href="#beverages">Beverages</a>
+                </div>
+            </div>
+            <a href="#" class="nav-link">About Us</a>
+        </nav>
+
+        <div class="cart-trigger" onclick="scrollToMenu()" style="cursor: pointer; font-weight: 700; color: #4B2C20;">
+            Order Now
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Authentic Tastes</h1>
+        <p>Made with passion, inspired by tradition — bringing you the true taste of Hassan..</p>
+    </section>
+
+    <main class="menu-section" id="menu">
+
+        <!-- Breakfast Category -->
+        <h2 class="category-title" id="breakfast">Breakfast Specialties</h2>
+        <div class="menu-grid">
+            <!-- Idli Sambar -->
+            <div class="menu-card" style="animation-delay: 0.1s">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=800"
+                        alt="Idli Sambar" class="card-img">
+                </div>
+                <div class="card-content">
+                    <h3>Classic Idli Sambar</h3>
+                    <p>Soft steamed rice cakes served with piping hot dal sambar and coconut chutney.</p>
+                    <div class="card-footer">
+                        <span class="price">₹45</span>
+                        <button class="add-btn" onclick="addToCart('Idli Sambar', 45)">Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Masala Dosa -->
+            <div class="menu-card" style="animation-delay: 0.2s">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&q=80&w=800"
+                        alt="Masala Dosa" class="card-img">
+                </div>
+                <div class="card-content">
+                    <h3>Masala Dosa</h3>
+                    <p>Thin crispy rice crepe filled with spicy tempered mash potato.</p>
+                    <div class="card-footer">
+                        <span class="price">₹80</span>
+                        <button class="add-btn" onclick="addToCart('Masala Dosa', 80)">Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plain Dosa -->
+            <div class="menu-card" style="animation-delay: 0.3s">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=800"
+                        alt="Plain Dosa" class="card-img">
+                </div>
+                <div class="card-content">
+                    <h3>Golden Plain Dosa</h3>
+                    <p>Perfectly crisp and buttery golden crepe served with chutney.</p>
+                    <div class="card-footer">
+                        <span class="price">₹60</span>
+                        <button class="add-btn" onclick="addToCart('Plain Dosa', 60)">Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Onion Dosa -->
+            <div class="menu-card" style="animation-delay: 0.4s">
+                <div class="card-img-wrapper">
+                    <img src="https://st1.photogallery.ind.sh/wp-content/uploads/indiacom/how-to-make-onion-dosa-at-home-202409-1726248532.jpg?impolicy=Medium_Widthonly&w=500&h=375"
+                        alt="Onion Dosa" class="card-img">
+                </div>
+                <div class="card-content">
+                    <h3>Onion Podi Dosa</h3>
+                    <p>Crunchy dosa topped with finely chopped onions and spicy podi.</p>
+                    <div class="card-footer">
+                        <span class="price">₹90</span>
+                        <button class="add-btn" onclick="addToCart('Onion Dosa', 90)">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Beverages Category -->
+        <h2 class="category-title" id="beverages">Beverages</h2>
+        <div class="menu-grid">
+            <!-- Filter Coffee -->
+            <div class="menu-card" style="animation-delay: 0.5s">
+                <div class="card-img-wrapper">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/016/584/721/small/south-indian-filter-coffee-served-in-a-traditional-brass-or-stainless-steel-cup-free-photo.jpg"
+                        alt="Filter Coffee" class="card-img">
+                </div>
+                <div class="card-content">
+                    <h3>Traditional Filter Coffee</h3>
+                    <p>Strong, frothy, and authentic Kaapi served in a brass tumbler.</p>
+                    <div class="card-footer">
+                        <span class="price">₹35</span>
+                        <button class="add-btn" onclick="addToCart('Filter Coffee', 35)">Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ginger Tea -->
+            <div class="menu-card" style="animation-delay: 0.6s">
+                <div class="card-img-wrapper">
+                    <img src="https://media.istockphoto.com/id/910422810/photo/hot-homemade-ginger-tea.jpg?s=612x612&w=0&k=20&c=7Fko3rD8OizvZBjctT7Cqar7T3WPH8ReCQPpGV-nx2I="
+                        alt="Ginger Tea" class="card-img">
+                </div>
+                <div class="card-content">
+                    <h3>Hot Ginger Tea</h3>
+                    <p>Aromatic tea infused with fresh crushed ginger for a refreshing kick.</p>
+                    <div class="card-footer">
+                        <span class="price">₹25</span>
+                        <button class="add-btn" onclick="addToCart('Ginger Tea', 25)">Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lemon Tea -->
+            <div class="menu-card" style="animation-delay: 0.7s">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=800"
+                        alt="Lemon Tea" class="card-img">
+                </div>
+                <div class="card-content">
+                    <h3>Fresh Lemon Tea</h3>
+                    <p>Light and healthy black tea with a splash of fresh lime.</p>
+                    <div class="card-footer">
+                        <span class="price">₹20</span>
+                        <button class="add-btn" onclick="addToCart('Lemon Tea', 20)">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Bottom Cart -->
+    <div class="bottom-cart" id="bottom-cart" onclick="placeOrder()">
+        <div class="cart-info">
+            <span class="cart-count-pill" id="cart-count">0 Items</span>
+            <span id="cart-total">Total: ₹0</span>
+        </div>
+        <div class="order-btn-link">Place Order ➔</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
